@@ -1,0 +1,8 @@
+_compilation
+.deploy
+.git
+.gitignore
+wrangler.jsonc
+wrangler.jsonc.pages.bak
+node_modules
+.DS_Store
