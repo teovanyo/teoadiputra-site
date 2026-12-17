@@ -2,8 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teoadiputra.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/</loc>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/anthropic-economic-index-ai-lifts-productivity-but-not-jobs-or-pay/</loc>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/four-states-sue-openai-anthropic-google-to-halt-high-risk-ai/</loc>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/openai-says-websites-block-chatgpt-agents-half-as-often/</loc>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/openai-weighs-late-february-ipo-filing-as-banks-push-back-on-credit/</loc>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/ramp-raises-3-billion-at-78-billion-valuation-to-sell-ai-work/</loc>
+    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/all-purpose-raises-180-million-to-build-teams-of-ai-agents/</loc>
+    <lastmod>2026-12-16T18:31:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/hyperagent-2-howie-liu-60-million-seed-ai-agents-as-employees/</loc>
+    <lastmod>2026-12-16T18:30:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/wsj-ai-silent-hiring-freeze-jobs-disappear-before-they-are-filled/</loc>
+    <lastmod>2026-12-16T18:29:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/openai-claims-ai-proof-of-beal-conjecture-verification-ongoing/</loc>
+    <lastmod>2026-12-16T18:28:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/bitcoin-falls-below-44000-as-etf-outflows-continue/</loc>
+    <lastmod>2026-12-16T18:27:00.000Z</lastmod>
   </url>
 </urlset>
