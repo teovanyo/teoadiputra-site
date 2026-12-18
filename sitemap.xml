@@ -2,13 +2,29 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teoadiputra.com/</loc>
-    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+    <lastmod>2026-12-18T12:54:42.885Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://teoadiputra.com/news/</loc>
-    <lastmod>2026-12-17T12:59:00.000Z</lastmod>
+    <lastmod>2026-12-18T12:54:42.885Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/anthropic-runs-43000-ai-agents-eight-times-its-human-workforce/</loc>
+    <lastmod>2026-12-18T12:54:42.885Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/databricks-raises-4-billion-at-236-billion-valuation/</loc>
+    <lastmod>2026-12-18T12:54:42.885Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/ftc-and-doj-require-antitrust-filings-for-reverse-acquihires/</loc>
+    <lastmod>2026-12-18T12:54:42.885Z</lastmod>
+  </url>
+  <url>
+    <loc>https://teoadiputra.com/news/stripe-atlas-census-55-percent-of-2026-startups-built-without-engineer/</loc>
+    <lastmod>2026-12-18T12:54:42.885Z</lastmod>
   </url>
   <url>
     <loc>https://teoadiputra.com/news/anthropic-economic-index-ai-lifts-productivity-but-not-jobs-or-pay/</loc>
